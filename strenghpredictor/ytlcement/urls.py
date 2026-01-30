@@ -22,4 +22,5 @@ urlpatterns = [
     
     path("admin/", admin.site.urls),
     path("api/users/", include("predictorapi.api.users.users_url")),
+    path("api/predictor/", include("predictorapi.api.predictor.predictor_url")),
 ]
