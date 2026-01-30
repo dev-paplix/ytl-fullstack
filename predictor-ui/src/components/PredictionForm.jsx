@@ -67,7 +67,7 @@ const PredictionForm = () => {
     };
 
     return (
-        <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 max-w-7xl mx-auto my-8">
+        <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 mx-auto my-8 w-full">
             <div className="flex justify-between items-center mb-6">
                 <div>
                     <h2 className="text-2xl font-bold text-gray-800">New Prediction</h2>
@@ -83,7 +83,7 @@ const PredictionForm = () => {
             </div>
 
             <form onSubmit={handleSubmit}>
-                <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8 xl:grid-cols-10 2xl:grid-cols-12 gap-x-3 gap-y-4">
                     {FEATURES.map((feature) => (
                         <div key={feature} className="space-y-1">
                             <label className="block text-xs font-medium text-gray-500 truncate" title={feature}>
